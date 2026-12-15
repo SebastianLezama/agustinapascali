@@ -2,7 +2,7 @@ import React from "react";
 import { Outlet } from "react-router-dom";
 import NavBar from "./NavBar";
 import { Grid, GridItem, Heading } from "@chakra-ui/react";
-import SideBar from "./SideBar";
+// import SideBar from "./SideBar";
 
 
 

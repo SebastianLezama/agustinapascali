@@ -1,7 +1,7 @@
 import React from "react";
-import { supabase } from "../SupabaseClient";
+// import { supabase } from "../SupabaseClient";
 import { NavLink, useNavigate } from "react-router-dom";
-import { useAuth } from "../../Context/AuthContext";
+// import { useAuth } from "../../Context/AuthContext";
 // import { Box, Button, Flex, HStack, Heading, Spacer } from "@chakra-ui/react";
 import {
   Box,
@@ -67,7 +67,7 @@ const NavLinkss = ({ children }) => (
 const NavBar = () => {
   const { isOpen, onOpen, onClose } = useDisclosure();
   const navigate = useNavigate();
-  const { admin, isLoggedIn, user } = useAuth();
+  // const { admin, isLoggedIn, user } = useAuth();
 
   return (
     <>
@@ -81,9 +81,12 @@ const NavBar = () => {
             onClick={isOpen ? onClose : onOpen}
           />
           <HStack spacing={8} alignItems={"center"}>
-            <NavLinkss to={admin === false ? "/" : "/admin"}>
+            <NavLinkss to="/">
               Agustina Pascali
             </NavLinkss>
+            {/* <NavLinkss to={admin === false ? "/" : "/admin"}>
+              Agustina Pascali
+            </NavLinkss> */}
             <HStack
               as={"nav"}
               spacing={4}
@@ -108,7 +111,7 @@ const NavBar = () => {
                   // bg: useColorModeValue("teal.500", "gray.700"),
                 }}
               >
-                {user && user[0]?.name}
+                {/* {user && user[0]?.name} */}
                 {/* <Avatar
                   size={"sm"}
                   src={
@@ -151,7 +154,7 @@ const NavBar = () => {
                         </Link>
                 </MenuItem>
               </MenuList>
-              {isLoggedIn ? (
+              {/* {isLoggedIn ? (
                 <Button
                   colorScheme="blue"
                   onClick={() => {
@@ -170,7 +173,7 @@ const NavBar = () => {
                 >
                   Sign In
                 </Button>
-              )}
+              )} */}
             </Menu>
           </Flex>
         </Flex>

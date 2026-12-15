@@ -79,11 +79,14 @@ export default function SmallCentered() {
             </SocialButton> */}
             <Button
                   as={Link}
-                  rightIcon={<Image alt='whatsapp' src={"https://icongr.am/fontawesome/whatsapp.svg?size=30&color=25d366" } />}
+                  rightIcon={<Image alt='whatsapp' src={"public/whatsapp.png"} height={39} />}
                   isExternal
                   href={`https://wa.me/5491121721711?text=${encodeURIComponent(text)}`}
                   bgColor={useColorModeValue("blackAlpha.200", "whiteAlpha.200")}
-                  w={"fit-content"}
+                  h={"30px"}
+                  
+                  // w={"fit-content"}
+                  style={{ backgroundColor: 'transparent' }}
                   // minW={"220px"}
                   _hover={{ textDecoration: "None" }}
                 >

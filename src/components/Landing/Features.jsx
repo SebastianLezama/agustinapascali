@@ -24,13 +24,13 @@ import { ReactElement } from "react";
 //   icon?: ReactElement;
 // }
 
-const featureImage = "https://waouznfjhihauptkfimb.supabase.co/storage/v1/object/sign/Images/IMG_6722.JPG?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV84Y2E2ODM0YS1mYzhiLTRkOTItYTEzNi0yYmM2NTQ1ZGJjYmIiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJJbWFnZXMvSU1HXzY3MjIuSlBHIiwiaWF0IjoxNzU1MDkyNDk3LCJleHAiOjE5MTI3NzI0OTd9.UBXIymS5ayLvs8JlLKsnEyNqbAvfnmfT-otSpasm1o4"
+const featureImage = "public/agus_home.JPG"
 
 const text =
   "Soy Agustina Pascali, Licenciada en Psicología, especializada en Psicoterapias Contextuales (MN N° 68460). Me gradué en el año 2017, en la Universidad Favaloro, y luego continué mi formación en Fundación FORO donde me interioricé en la Terapia Dialéctico Comportamental (DBT), la Terapia de Aceptación y Compromiso (ACT) y Mindfulness en Psicoterapia. También he sido coordinadora de grupos de habilidades DBT. Y posteriormente, me he capacitado en la Terapia Integrativa de Parejas (IBCT) en el Centro Argentino de Terapias Contextuales. Todos estos modelos de Psicoterapia son emergentes de la Psicología Conductual Contextual y cuentan con soporte empírico.";
 
 const text2 =
-  "En el último tiempo también me he interesado en estudiar el uso de hongos psicodélicos y adaptógenos con fines terapéuticos, un tema que se encuentra a la vanguardia de la investigación actual. Buscando integrar saberes ancestrales a las prácticas más modernas, con el propósito de ampliar mi perspectiva hacia una visión holística del ser humano.";
+  "En el último tiempo también me he interesado en estudiar fitoterapia aplicada a la salud, capacitándome en el Instituto de Investigaciones Herbarias de la UBA, con el propósito de ampliar mi perspectiva hacia una visión más holística del ser humano. Sumándolo a mis recursos terapéuticos.";
 
 const text3 =
   "Ofrezco mi servicio de psicoterapia de manera remota para todo el mundo.";
@@ -78,9 +78,9 @@ export default function Features() {
             <Text color={"gray.800"} fontSize={"lg"}>
               {text2}
             </Text>
-            <Text color={"gray.800"} fontSize={"lg"}>
+            {/* <Text color={"gray.800"} fontSize={"lg"}>
               {text3}
-            </Text>
+            </Text> */}
             <Stack
               spacing={4}
               divider={
@@ -108,13 +108,13 @@ export default function Features() {
                 iconBg={useColorModeValue("green.100", "green.900")}
                 text={"Terapia online para todo el mundo"}
               />
-              {/* <Feature
+              <Feature
                 icon={
                   <Icon as={IoBodySharp} color={"purple.500"} w={5} h={5} />
                 }
                 iconBg={useColorModeValue("purple.100", "purple.900")}
-                text={"Meditaciones online"}
-              /> */}
+                text={"Terapia de Parejas"}
+              />
             </Stack>
           </Stack>
           <Flex>
