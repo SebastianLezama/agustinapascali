@@ -78,21 +78,21 @@ export default function SmallCentered() {
               <FaYoutube />
             </SocialButton> */}
             <Button
-                  as={Link}
-                  rightIcon={<Image alt='whatsapp' src={"public/whatsapp.png"} height={39} />}
-                  isExternal
-                  href={`https://wa.me/5491121721711?text=${encodeURIComponent(text)}`}
-                  bgColor={useColorModeValue("blackAlpha.200", "whiteAlpha.200")}
-                  h={"30px"}
-                  
-                  // w={"fit-content"}
-                  style={{ backgroundColor: 'transparent' }}
-                  // minW={"220px"}
-                  _hover={{ textDecoration: "None" }}
-                >
-                  Contactame por WhatsApp
-                </Button>
-                {/* <SocialButton label={"Whatsapp"} href={`https://wa.me/5491121721711?text=${encodeURIComponent(text)}`}>Contactame por Whatsapp<Image alt='whatsapp' color={"blackAlpha.300"} src={"https://icongr.am/fontawesome/whatsapp.svg?size=30&color=ffffff" } /></SocialButton> */}
+              as={Link}
+              rightIcon={<Image alt='whatsapp' src={"/whatsapp.png"} height={39} />}
+              isExternal
+              href={`https://wa.me/5491121721711?text=${encodeURIComponent(text)}`}
+              bgColor={useColorModeValue("blackAlpha.200", "whiteAlpha.200")}
+              h={"30px"}
+
+              // w={"fit-content"}
+              style={{ backgroundColor: 'transparent' }}
+              // minW={"220px"}
+              _hover={{ textDecoration: "None" }}
+            >
+              Contactame por WhatsApp
+            </Button>
+            {/* <SocialButton label={"Whatsapp"} href={`https://wa.me/5491121721711?text=${encodeURIComponent(text)}`}>Contactame por Whatsapp<Image alt='whatsapp' color={"blackAlpha.300"} src={"https://icongr.am/fontawesome/whatsapp.svg?size=30&color=ffffff" } /></SocialButton> */}
             <SocialButton label={"Instagram"} href={"https://www.instagram.com/agustinapascali/"} target={"_blank"}>
               <FaInstagram />
             </SocialButton>
